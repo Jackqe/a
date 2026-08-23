@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07130f" />
+  <title>Azərbaycanda ən yaxşı poker</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1399310622039113');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --bg: #070506;
+      --bg2: #14090d;
+      --card: rgba(24, 12, 16, .78);
+      --line: rgba(219, 184, 110, .18);
+      --text: #fffaf1;
+      --muted: #d5c8bd;
+      --gold: #d9b56d;
+      --gold2: #f1d394;
+      --emerald: #0f6a4d;
+      --emerald2: #15966e;
+      --wine: #3a0d17;
+      --shadow: 0 34px 110px rgba(0,0,0,.58);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      position: relative;
+      isolation: isolate;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -25%;
+      z-index: -3;
+      background:
+        radial-gradient(circle at 18% 24%, rgba(125, 19, 40, .30), transparent 24%),
+        radial-gradient(circle at 80% 74%, rgba(15, 106, 77, .22), transparent 30%),
+        radial-gradient(circle at 50% 45%, rgba(217, 181, 109, .08), transparent 34%);
+      filter: blur(10px);
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(rgba(217,181,109,.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(217,181,109,.018) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      min-height: min(760px, calc(100vh - 32px));
+      display: grid;
+      place-items: center;
+      position: relative;
+      padding: 36px;
+    }
+
+    .glow {
+      position: absolute;
+      width: min(620px, 75vw);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 42% 42%, rgba(217,181,109,.14), transparent 34%),
+        radial-gradient(circle at 62% 62%, rgba(15,106,77,.18), transparent 48%);
+      filter: blur(18px);
+      pointer-events: none;
+      animation: breathe 6s ease-in-out infinite;
+    }
+
+    @keyframes breathe {
+      0%,100% { transform: scale(.96); opacity: .75; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+
+    .card {
+      width: min(760px, 100%);
+      padding: clamp(32px, 6vw, 68px);
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      background:
+        linear-gradient(180deg, rgba(38,16,22,.92), rgba(12,9,10,.90)),
+        radial-gradient(circle at 10% 0%, rgba(217,181,109,.08), transparent 34%);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(241,211,148,.42), rgba(217,181,109,.18), rgba(21,150,110,.12), rgba(255,255,255,.03));
+      -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .eyeline {
+      width: 72px;
+      height: 4px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold2), var(--gold));
+      box-shadow: 0 0 28px rgba(217,181,109,.30);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(40px, 7vw, 78px);
+      line-height: .98;
+      letter-spacing: -0.055em;
+      max-width: 720px;
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--gold2);
+      text-shadow: 0 0 24px rgba(217,181,109,.10);
+    }
+
+    p {
+      margin: 26px 0 0;
+      max-width: 610px;
+      font-size: clamp(18px, 2.25vw, 24px);
+      line-height: 1.55;
+      color: var(--muted);
+      text-wrap: balance;
+    }
+
+    .cta {
+      margin-top: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      padding: 0 28px;
+      border-radius: 16px;
+      color: #160d08;
+      background: linear-gradient(180deg, var(--gold2), var(--gold));
+      text-decoration: none;
+      font-weight: 850;
+      font-size: 18px;
+      letter-spacing: -.02em;
+      border: 1px solid rgba(255,255,255,.18);
+      box-shadow:
+        0 16px 36px rgba(217,181,109,.20),
+        inset 0 1px 0 rgba(255,255,255,.52),
+        inset 0 -1px 0 rgba(94,55,14,.20);
+      transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+      will-change: transform;
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.03);
+      box-shadow:
+        0 20px 48px rgba(217,181,109,.28),
+        inset 0 1px 0 rgba(255,255,255,.56),
+        inset 0 -1px 0 rgba(94,55,14,.24);
+    }
+
+    .cta:active {
+      transform: translateY(0) scale(.985);
+    }
+
+    .cta:focus-visible {
+      outline: 3px solid rgba(255,255,255,.85);
+      outline-offset: 5px;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        min-height: 100svh;
+        align-items: stretch;
+      }
+
+      .wrap {
+        width: 100%;
+        min-height: 100svh;
+        padding: 14px;
+        place-items: stretch;
+      }
+
+      .glow {
+        width: 92vw;
+        top: 4vh;
+        left: 4vw;
+      }
+
+      .card {
+        width: 100%;
+        min-height: calc(100svh - 28px);
+        border-radius: 28px;
+        padding: 30px 22px 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+
+      .eyeline {
+        width: 58px;
+        height: 3px;
+        margin-bottom: 22px;
+      }
+
+      h1 {
+        font-size: clamp(42px, 13vw, 58px);
+        line-height: .98;
+        letter-spacing: -0.052em;
+        max-width: 10ch;
+      }
+
+      p {
+        margin-top: 20px;
+        font-size: clamp(17px, 4.8vw, 20px);
+        line-height: 1.5;
+        max-width: 30ch;
+      }
+
+      .cta {
+        width: 100%;
+        min-height: 62px;
+        margin-top: 28px;
+        border-radius: 18px;
+        font-size: 18px;
+        box-shadow:
+          0 14px 34px rgba(217,181,109,.20),
+          inset 0 1px 0 rgba(255,255,255,.52),
+          inset 0 -1px 0 rgba(94,55,14,.20);
+      }
+    }
+
+    @media (max-width: 380px) {
+      .wrap {
+        padding: 10px;
+      }
+
+      .card {
+        min-height: calc(100svh - 20px);
+        border-radius: 24px;
+        padding: 26px 19px 18px;
+      }
+
+      h1 {
+        font-size: 39px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .cta {
+        min-height: 58px;
+        margin-top: 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1399310622039113&ev=PageView&noscript=1"
+      alt="" />
+  </noscript>
+
+  <main class="wrap">
+    <div class="glow" aria-hidden="true"></div>
+    <section class="card">
+      <div class="eyeline" aria-hidden="true"></div>
+      <h1>Azərbaycanda ən yaxşı <em>poker</em></h1>
+      <p>Ən yaxşı bonuslar, canlı oyunçular və sürətli giriş ilə etibarlı poker otağı.</p>
+      <a
+        class="cta"
+        href="https://t.me/+r-V-K0lUnZRlYWVi"
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="if(window.fbq){fbq('track','Lead');}"
+      ><strong>Telegram-a keç</strong></a>
+    </section>
+  </main>
+</body>
+</html>
